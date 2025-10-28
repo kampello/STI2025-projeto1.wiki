@@ -66,3 +66,17 @@ esta **palavra** esta a negrito - e a *italico* ou ~~riscado~~
 [Markdown Guide]: https:\\google.com
 [1]: https:\\google.com
 [google]: https:\\google.com
+![icon markdown](https://cdn.arstechnica.net/wp-content/uploads/2012/06/torvaldsnvidia.jpg)
+
+<hr>
+
+##codigo
+
+posso usar `print("ola")` 
+
+blocos de codigo
+
+```
+    k = f(c^2)
+```
+![icon markdown](https://images.teepublic.com/derived/production/designs/73094774_1/1741287848/i_p:c_ffffff,s_630,q_90.jpg)
