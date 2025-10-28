@@ -83,3 +83,20 @@ blocos de codigo
 
 >[!NOTE]
 > KILLER 
+
+>[!IMPORTANT]
+> KILLER 
+
+# listas
+
+- [ ] alarg
+- [ ] alarg1
+- [ ] alarg
+- [ ] alarg
+- [x] raw
+
+:smiley:
+
+NOME | NUMERO | Codigo Postal | morada
+-----|--------|:---------------:|---------
+1234 |antonio | 8000 | Loulé
