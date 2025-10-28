@@ -80,3 +80,6 @@ blocos de codigo
     k = f(c^2)
 ```
 ![icon markdown](https://images.teepublic.com/derived/production/designs/73094774_1/1741287848/i_p:c_ffffff,s_630,q_90.jpg)
+
+>[!NOTE]
+> KILLER 
