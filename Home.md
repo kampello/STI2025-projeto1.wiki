@@ -27,3 +27,25 @@ aparecer
 em
 uma
 linha
+
+## Listas
+
+listas podem ser ordenadas ou não ordenadas
+
+### Listas não ordenadas
+
+listas não ordenadas podem ser criadas utilizando o ',+ ou *
+
+- pequeno almoço
+    - galão
+- almoço
+- jantar
+
+### Listas Ordenadas
+
+Listas ordenadsa são criadas esecrevendo um numero, seguido de um ponto final e um espaço
+
+1. primeiro item
+2. CTESP
+    1. STI
+    2. LESTI
