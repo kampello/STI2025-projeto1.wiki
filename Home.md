@@ -14,3 +14,16 @@
 Como escrever um paragrafo?
 Sera que esta linha esta num paragrafo separado da primeira?
 Isto é uma nova linha...
+
+Deixar uma linha em branco para separar paragrafos
+
+isto
+é
+uma
+frase
+que 
+vai
+aparecer
+em
+uma
+linha
