@@ -49,3 +49,20 @@ Listas ordenadsa são criadas esecrevendo um numero, seguido de um ponto final e
 2. CTESP
     1. STI
     2. LESTI
+
+## negrito
+esta **palavra** esta a negrito - e a *italico* ou ~~riscado~~
+``nothing`` texto rodeado
+
+## Links
+[Texto](https:\\google.com)
+
+[Google][google]
+
+[gitHub][1]
+
+[Markdown Guide]
+
+[Markdown Guide]: https:\\google.com
+[1]: https:\\google.com
+[google]: https:\\google.com
